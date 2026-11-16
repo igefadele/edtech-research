@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Independent"
+repository-code: "https://github.com/igefadele/edtech/tree/main/papers/paper2"
+url: "https://github.com/igefadele/edtech"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "edtech"
+  - "paper2"
+
+preferred-citation:
+  type: article
+  title: "Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Independent"
+  year: 2026
