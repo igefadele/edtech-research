@@ -12,7 +12,9 @@ This repository houses the public replication packages, empirical datasets, and 
 
 | Paper / Topic Slug | Paper Title | Status | Replication Package | DOI / Zenodo |
 |---|---|:---:|:---:|:---:|
+| **`paper1-executable-curricula`** | *Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview* | Submission-Ready | [`./papers/paper1-executable-curricula`](./papers/paper1-executable-curricula) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 | **`paper2-reproducibility-decay-ml`** | *Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents* | Submission-Ready | [`./papers/paper2-reproducibility-decay-ml`](./papers/paper2-reproducibility-decay-ml) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-medium-rot-modality-comparison`** | *Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction — Package Overview* | Submission-Ready | [`./papers/paper3-medium-rot-modality-comparison`](./papers/paper3-medium-rot-modality-comparison) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -25,7 +27,19 @@ PUBLICATIONS/EDTECH/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
+│   ├── paper1-executable-curricula/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
+│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
+│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
 │   ├── paper2-reproducibility-decay-ml/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
+│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
+│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   ├── paper3-medium-rot-modality-comparison/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
@@ -44,8 +58,8 @@ Each paper subfolder is released with a **permanent Zenodo Concept DOI** represe
 
 To publish a specific paper package to Zenodo:
 ```bash
-git tag paper2-reproducibility-decay-ml-v1.0.0
-git push origin paper2-reproducibility-decay-ml-v1.0.0
+git tag paper1-executable-curricula-v1.0.0
+git push origin paper1-executable-curricula-v1.0.0
 ```
 
 ---
@@ -59,7 +73,7 @@ git push origin paper2-reproducibility-decay-ml-v1.0.0
    ```
 2. **Navigate to the Target Paper Package:**
    ```bash
-   cd papers/paper2-reproducibility-decay-ml
+   cd papers/paper1-executable-curricula
    ```
 3. **Execute Numerical Models & Reproduce Plots:**
    Inspect the paper-specific `README.md` for exact dependencies, then execute the replication scripts directly.

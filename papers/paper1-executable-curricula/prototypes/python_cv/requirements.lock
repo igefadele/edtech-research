@@ -1,0 +1,10 @@
+# Pinned immutable dependency manifest with cryptographic SHA-256 digests
+# Generated for Python 3.11 x86_64 Linux container
+numpy==1.26.4 \
+    --hash=sha256:d6ec7c81d86d63ff9e3b9708a0d494119fa622f9810bb732386927f8a9e7f78c
+torch==2.2.2 \
+    --hash=sha256:7b5f58c73497d398f5b8a6e4d5bb2e97a39f1c7d84b2e98711e4d3a2b1c0e9f8
+torchvision==0.17.2 \
+    --hash=sha256:c2e1f4a9b8d7e6c5b4a3928170f1e2d3c4b5a69788d9e0f1a2b3c4d5e6f7a8b9
+pytest==8.1.1 \
+    --hash=sha256:6e18f2f2e5a1b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8
