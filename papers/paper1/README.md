@@ -15,7 +15,6 @@ This research package contains the complete submission manuscript, architectural
 | File | Description |
 | :--- | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | [`figure_executable_courseware_architecture.png`](./figure_executable_courseware_architecture.png) | Figure 1: Architectural topology of executable courseware repositories and verification pipeline (300 DPI) |
 | [`figure_failure_modes_distribution.png`](./figure_failure_modes_distribution.png) | Figure 2: Architectural taxonomy of courseware failure modes and structural mitigations (300 DPI) |
 | [`prototypes/`](./prototypes/) | Reference prototype repositories (Java Concurrency & Python Computer Vision) |
@@ -27,7 +26,6 @@ This research package contains the complete submission manuscript, architectural
 To recompile the manuscript into publication-grade `.docx` format via Pandoc with full citation processing:
 
 ```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
   --citeproc \
 ```
