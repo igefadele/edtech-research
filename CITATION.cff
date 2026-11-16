@@ -26,8 +26,8 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Independent"
     year: 2026
-    url: "https://github.com/igefadele/edtech/tree/main/papers/paper1-executable-curricula"
-    scope: "Cite this reference when utilizing assets in the /papers/paper1-executable-curricula directory."
+    url: "https://github.com/igefadele/edtech/tree/main/papers/paper1-executable-curricula-as-code"
+    scope: "Cite this reference when utilizing assets in the /papers/paper1-executable-curricula-as-code directory."
 
   - type: article
     title: "Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents"

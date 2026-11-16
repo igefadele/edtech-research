@@ -7,14 +7,14 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
-repository-code: "https://github.com/igefadele/edtech/tree/main/papers/paper1-executable-curricula"
+repository-code: "https://github.com/igefadele/edtech/tree/main/papers/paper1-executable-curricula-as-code"
 url: "https://github.com/igefadele/edtech"
 license: "MIT"
 keywords:
   - "replication package"
   - "open science"
   - "edtech"
-  - "paper1-executable-curricula"
+  - "paper1-executable-curricula-as-code"
 
 preferred-citation:
   type: article
