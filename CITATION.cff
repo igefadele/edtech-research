@@ -19,17 +19,6 @@ keywords:
 
 references:
   - type: article
-    title: "Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
-        affiliation: "Independent"
-    year: 2026
-    url: "https://github.com/igefadele/edtech/tree/main/papers/paper1"
-    scope: "Cite this reference when utilizing assets in the /papers/paper1 directory."
-
-  - type: article
     title: "Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents"
     authors:
       - family-names: "Fadele"
@@ -37,17 +26,6 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Independent"
     year: 2026
-    url: "https://github.com/igefadele/edtech/tree/main/papers/paper2"
-    scope: "Cite this reference when utilizing assets in the /papers/paper2 directory."
-
-  - type: article
-    title: "Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction — Package Overview"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
-        affiliation: "Independent"
-    year: 2026
-    url: "https://github.com/igefadele/edtech/tree/main/papers/paper3"
-    scope: "Cite this reference when utilizing assets in the /papers/paper3 directory."
+    url: "https://github.com/igefadele/edtech/tree/main/papers/paper2-reproducibility-decay-ml"
+    scope: "Cite this reference when utilizing assets in the /papers/paper2-reproducibility-decay-ml directory."
 
