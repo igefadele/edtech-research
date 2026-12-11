@@ -216,7 +216,7 @@ def run_reproducibility_decay_simulation():
             run_id += 1
 
     df_runs = pd.DataFrame(build_records)
-    runs_csv_path = os.path.join(output_dir, "reproducibility_decay_pilot_runs.csv")
+    runs_csv_path = os.path.join(os.path.dirname(output_dir), "data", "reproducibility_decay_pilot_runs.csv")
     df_runs.to_csv(runs_csv_path, index=False)
     print(f"[+] Exported 546 CI build runs to: {runs_csv_path}")
 
@@ -239,7 +239,7 @@ def run_reproducibility_decay_simulation():
     ]
     
     df_summary = pd.DataFrame(summary_rows)
-    summary_csv_path = os.path.join(output_dir, "decay_metrics_summary.csv")
+    summary_csv_path = os.path.join(os.path.dirname(output_dir), "data", "decay_metrics_summary.csv")
     df_summary.to_csv(summary_csv_path, index=False)
     print(f"\n[+] Summary Metrics Exported to: {summary_csv_path}")
     print(df_summary.to_string(index=False))
@@ -273,7 +273,7 @@ def run_reproducibility_decay_simulation():
     ax1.annotate('', xy=(0.50, 0.35), xytext=(0.50, 0.60), arrowprops=dict(arrowstyle='<-', linewidth=1.8, color='#059669', linestyle='--'))
     
     plt.title("Figure 1: Automated Continuous Integration Attribution and Telemetry Sensor Pipeline", fontsize=13, weight='bold', pad=15, color='#0F172A')
-    fig1_path = os.path.join(output_dir, "figure_reproducibility_attribution_pipeline.png")
+    fig1_path = os.path.join(os.path.dirname(output_dir), "figures", "figure_reproducibility_attribution_pipeline.png")
     plt.savefig(fig1_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Figure 1 generated: {fig1_path}")
@@ -357,7 +357,7 @@ def run_reproducibility_decay_simulation():
         axes[1, 1].text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 1.2, f"{pct}%", ha='center', fontsize=9.5, weight='bold', color='#1E293B')
     axes[1, 1].grid(axis='y', linestyle=':', alpha=0.7)
     
-    fig2_path = os.path.join(output_dir, "figure_empirical_decay_distributions.png")
+    fig2_path = os.path.join(os.path.dirname(output_dir), "figures", "figure_empirical_decay_distributions.png")
     plt.savefig(fig2_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Figure 2 generated: {fig2_path}")

@@ -65,8 +65,8 @@ print("[*] Scientific environment initialized successfully.")
 import simulate_reproducibility_decay
 simulate_reproducibility_decay.run_reproducibility_decay_simulation()
 
-df_runs = pd.read_csv("reproducibility_decay_pilot_runs.csv")
-df_summary = pd.read_csv("decay_metrics_summary.csv")
+df_runs = pd.read_csv("../data/reproducibility_decay_pilot_runs.csv")
+df_summary = pd.read_csv("../data/decay_metrics_summary.csv")
 
 print(f"Total CI Runs Logged: {len(df_runs)}")
 print(f"Verified Upstream Failures: {len(df_runs[df_runs['status'] == 'FAIL'])}")
@@ -95,8 +95,8 @@ print(f"Range-pinned median lambda: {range_cohort.median():.2f}")
 
     # Cell 5: Display Figures
     cells.append(nbf.v4.new_code_cell("""# Verify Figure 1 & Figure 2 exist
-assert os.path.exists("figure_reproducibility_attribution_pipeline.png"), "Figure 1 missing"
-assert os.path.exists("figure_empirical_decay_distributions.png"), "Figure 2 missing"
+assert os.path.exists("../figures/figure_reproducibility_attribution_pipeline.png"), "Figure 1 missing"
+assert os.path.exists("../figures/figure_empirical_decay_distributions.png"), "Figure 2 missing"
 print("[+] Figures verified on disk at 300 DPI.")
 """))
 

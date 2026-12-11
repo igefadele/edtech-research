@@ -15,8 +15,8 @@ This research package contains the complete submission manuscript, comparative a
 | File | Description |
 | :--- | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| [`figure_modality_failure_pathways.png`](./figure_modality_failure_pathways.png) | Figure 1: Failure propagation pathways in static video recordings versus continuously verified executable courseware (300 DPI) |
-| [`figure_modality_cost_curves.png`](./figure_modality_cost_curves.png) | Figure 2: Longitudinal maintenance cost profiles comparing studio video re-recording against containerized courseware commits (300 DPI) |
+| [`figures/figure_modality_failure_pathways.png`](./figures/figure_modality_failure_pathways.png) | Figure 1: Failure propagation pathways in static video recordings versus continuously verified executable courseware (300 DPI) |
+| [`figures/figure_modality_cost_curves.png`](./figures/figure_modality_cost_curves.png) | Figure 2: Longitudinal maintenance cost profiles comparing studio video re-recording against containerized courseware commits (300 DPI) |
 
 ---
 

@@ -30,21 +30,21 @@ PUBLICATIONS/EDTECH/
 │   ├── paper1-executable-curricula-as-code/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper2-reproducibility-decay-ml/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper3-medium-rot-modality-comparison/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index
