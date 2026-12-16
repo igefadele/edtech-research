@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
-    orcid: "https://orcid.org/0009-0005-7288-5188"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
     affiliation: "Independent"
 repository-code: "https://github.com/igefadele/edtech-research"
 url: "https://github.com/igefadele/edtech-research"
@@ -23,7 +23,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper1-executable-curricula-as-code"
@@ -34,7 +34,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper2-reproducibility-decay-ml"
@@ -45,7 +45,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper3-medium-rot-modality-comparison"
