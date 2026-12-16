@@ -7,8 +7,8 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
-repository-code: "https://github.com/igefadele/edtech/tree/main/papers/paper2-reproducibility-decay-ml"
-url: "https://github.com/igefadele/edtech"
+repository-code: "https://github.com/igefadele/edtech-research/tree/main/papers/paper2-reproducibility-decay-ml"
+url: "https://github.com/igefadele/edtech-research"
 license: "MIT"
 keywords:
   - "replication package"

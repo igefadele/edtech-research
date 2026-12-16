@@ -1,6 +1,6 @@
 # Executable Curricula & Computational Reproducibility Suite
 
-This repository houses the public replication packages, empirical datasets, and simulation code for submission-ready papers in the **EDTECH** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **EDTECH** research series.
 
 > **Project Scope:** Educational Technology, Reproducible Research & Interactive Computing  
 > **Lead Researcher:** Ige Fadele (Independent)  
@@ -8,13 +8,13 @@ This repository houses the public replication packages, empirical datasets, and 
 
 ---
 
-## Submission-Ready Papers in this Research Suite
+## Papers in this Research Suite
 
-| Paper / Topic Slug | Paper Title | Status | Replication Package | DOI / Zenodo |
-|---|---|:---:|:---:|:---:|
-| **`paper1-executable-curricula-as-code`** | *Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education* | Submission-Ready | [`./papers/paper1-executable-curricula-as-code`](./papers/paper1-executable-curricula-as-code) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-reproducibility-decay-ml`** | *Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark* | Submission-Ready | [`./papers/paper2-reproducibility-decay-ml`](./papers/paper2-reproducibility-decay-ml) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper3-medium-rot-modality-comparison`** | *Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction* | Submission-Ready | [`./papers/paper3-medium-rot-modality-comparison`](./papers/paper3-medium-rot-modality-comparison) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
+|---|---|:---:|:---:|
+| **`paper1-executable-curricula-as-code`** | *Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education* | [`./papers/paper1-executable-curricula-as-code`](./papers/paper1-executable-curricula-as-code) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-reproducibility-decay-ml`** | *Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark* | [`./papers/paper2-reproducibility-decay-ml`](./papers/paper2-reproducibility-decay-ml) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-medium-rot-modality-comparison`** | *Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction* | [`./papers/paper3-medium-rot-modality-comparison`](./papers/paper3-medium-rot-modality-comparison) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -23,7 +23,7 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-edtech/
+edtech-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
@@ -62,8 +62,8 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/igefadele/edtech.git
-   cd edtech
+   git clone https://github.com/igefadele/edtech-research.git
+   cd edtech-research
    ```
 2. **Navigate to the Target Paper Package:**
    ```bash
@@ -81,7 +81,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
   title={Executable Curricula & Computational Reproducibility Suite},
   author={Ige Fadele},
   year={2026},
-  howpublished={\url{https://github.com/igefadele/edtech}}
+  howpublished={\url{https://github.com/igefadele/edtech-research}}
 }
 ```
 
