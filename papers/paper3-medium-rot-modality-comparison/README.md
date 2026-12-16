@@ -1,6 +1,7 @@
 # Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Affiliation:** Center for Software Engineering & Technical Education  
 **Correspondence:** `ige.fadele@savadub.com`
 

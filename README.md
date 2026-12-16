@@ -3,7 +3,7 @@
 This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **EDTECH** research series.
 
 > **Project Scope:** Educational Technology, Reproducible Research & Interactive Computing  
-> **Lead Researcher:** Ige Fadele (Independent)  
+> **Lead Researcher:** Ige Amos Fadele (Independent)  
 > **ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 
 ---
@@ -79,7 +79,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 ```bibtex
 @misc{fadele2026_edtech_suite,
   title={Executable Curricula & Computational Reproducibility Suite},
-  author={Ige Fadele},
+  author={Fadele, Ige Amos},
   year={2026},
   howpublished={\url{https://github.com/igefadele/edtech-research}}
 }

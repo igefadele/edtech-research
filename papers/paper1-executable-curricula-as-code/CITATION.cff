@@ -4,7 +4,7 @@ title: "Replication Package: Paper 1: Executable Courseware as Code: An Architec
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
 repository-code: "https://github.com/igefadele/edtech-research/tree/main/papers/paper1-executable-curricula-as-code"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "Independent"
   year: 2026

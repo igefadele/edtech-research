@@ -4,7 +4,7 @@ title: "Executable Curricula & Computational Reproducibility Suite"
 type: software
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
 repository-code: "https://github.com/igefadele/edtech-research"
@@ -22,7 +22,7 @@ references:
     title: "Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Independent"
     year: 2026
@@ -33,7 +33,7 @@ references:
     title: "Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Independent"
     year: 2026
@@ -44,7 +44,7 @@ references:
     title: "Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction — Package Overview"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Independent"
     year: 2026
