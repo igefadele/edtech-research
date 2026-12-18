@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
-title: "Replication Package: Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction"
+title: "Replication Package: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction"
 type: dataset
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "Independent"
+    affiliation: "Savadub Institute / Independent"
 repository-code: "https://github.com/igefadele/edtech-research/tree/main/papers/paper3-medium-rot-modality-comparison"
 url: "https://github.com/igefadele/edtech-research"
 license: "MIT"
@@ -14,14 +14,14 @@ keywords:
   - "replication package"
   - "open science"
   - "edtech"
-  - "paper3-medium-rot-modality-comparison"
+  - "medium-rot-modality-comparison"
 
 preferred-citation:
   type: article
-  title: "Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction — Package Overview"
+  title: "Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction"
   authors:
     - family-names: "Fadele"
       given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0008-1730-2124"
-      affiliation: "Independent"
+      affiliation: "Savadub Institute / Independent"
   year: 2026

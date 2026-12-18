@@ -1,4 +1,4 @@
-# Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education
+# Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education
 
 **Author:** Ige Amos Fadele  
 **ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  

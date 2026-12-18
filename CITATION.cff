@@ -1,53 +1,52 @@
 cff-version: 1.2.0
 message: "If you use assets, simulation routines, or datasets from this repository, please cite the specific paper subfolder or this research suite as below."
-title: "Executable Curricula & Computational Reproducibility Suite"
+title: "Computing Education and Reproducibility"
 type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "Independent"
+    affiliation: "Savadub Institute / Independent"
 repository-code: "https://github.com/igefadele/edtech-research"
 url: "https://github.com/igefadele/edtech-research"
 license: "MIT"
-date-released: "2026-11-16"
+date-released: "2026-12-18"
 keywords:
-  - "edtech"
-  - "research monorepo"
-  - "open science"
+  - "computing education"
+  - "reproducibility"
+  - "executable courseware"
   - "replication package"
 
 references:
   - type: article
-    title: "Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview"
+    title: "Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper1-executable-curricula-as-code"
     scope: "Cite this reference when utilizing assets in the /papers/paper1-executable-curricula-as-code directory."
 
   - type: article
-    title: "Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package — Package Contents"
+    title: "Reproducibility Decay in Machine Learning and Data Science Teaching Materials: A Measurement Protocol and Calibrated Simulation Model"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper2-reproducibility-decay-ml"
     scope: "Cite this reference when utilizing assets in the /papers/paper2-reproducibility-decay-ml directory."
 
   - type: article
-    title: "Paper 3: Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction — Package Overview"
+    title: "Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/edtech-research/tree/main/papers/paper3-medium-rot-modality-comparison"
     scope: "Cite this reference when utilizing assets in the /papers/paper3-medium-rot-modality-comparison directory."
-

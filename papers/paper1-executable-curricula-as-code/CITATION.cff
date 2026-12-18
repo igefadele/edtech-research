@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
-title: "Replication Package: Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education"
+title: "Replication Package: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education"
 type: dataset
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "Independent"
+    affiliation: "Savadub Institute / Independent"
 repository-code: "https://github.com/igefadele/edtech-research/tree/main/papers/paper1-executable-curricula-as-code"
 url: "https://github.com/igefadele/edtech-research"
 license: "MIT"
@@ -14,14 +14,14 @@ keywords:
   - "replication package"
   - "open science"
   - "edtech"
-  - "paper1-executable-curricula-as-code"
+  - "executable-curricula-as-code"
 
 preferred-citation:
   type: article
-  title: "Paper 1: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education — Package Overview"
+  title: "Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education"
   authors:
     - family-names: "Fadele"
       given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0008-1730-2124"
-      affiliation: "Independent"
+      affiliation: "Savadub Institute / Independent"
   year: 2026

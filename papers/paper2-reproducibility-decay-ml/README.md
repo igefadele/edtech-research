@@ -1,4 +1,4 @@
-# Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark Package
+# Reproducibility Decay in Machine Learning and Data Science Teaching Materials: A Measurement Protocol and Calibrated Simulation Model
 
 **Author:** Ige Amos Fadele  
 **ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  

@@ -1,9 +1,10 @@
-# Executable Curricula & Computational Reproducibility Suite
+# Computing Education and Reproducibility
 
-This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **EDTECH** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for published and submitted papers in this research theme.
 
-> **Project Scope:** Educational Technology, Reproducible Research & Interactive Computing  
-> **Lead Researcher:** Ige Amos Fadele (Independent)  
+> **Theme Scope:** Lessons-as-Code, Continuous Educational Verification, and Reproducibility Decay.
+
+> **Lead Researcher:** Ige Amos Fadele  
 > **ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 
 ---
@@ -13,7 +14,7 @@ This repository houses the public replication packages, empirical datasets, and 
 | Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
 |---|---|:---:|:---:|
 | **`paper1-executable-curricula-as-code`** | *Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education* | [`./papers/paper1-executable-curricula-as-code`](./papers/paper1-executable-curricula-as-code) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-reproducibility-decay-ml`** | *Reproducibility Decay in Machine Learning Teaching Materials: Measurement Protocol & Simulation Benchmark* | [`./papers/paper2-reproducibility-decay-ml`](./papers/paper2-reproducibility-decay-ml) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-reproducibility-decay-ml`** | *Reproducibility Decay in Machine Learning and Data Science Teaching Materials: A Measurement Protocol and Calibrated Simulation Model* | [`./papers/paper2-reproducibility-decay-ml`](./papers/paper2-reproducibility-decay-ml) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 | **`paper3-medium-rot-modality-comparison`** | *Does the Medium Rot? An Analytical Maintenance Cost Model and Comparative Framework for Video-Based Versus Executable Laboratory Instruction* | [`./papers/paper3-medium-rot-modality-comparison`](./papers/paper3-medium-rot-modality-comparison) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
@@ -49,41 +50,3 @@ edtech-research/
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index
 ```
-
----
-
-## Zenodo DOI & Archival Releases
-
-Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions. Reviewers and readers can access the frozen archival snapshots and cite specific versions directly via the Zenodo badges in the table above or the `CITATION.cff` file inside each paper directory.
-
----
-
-## Replication & Usage Instructions
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/igefadele/edtech-research.git
-   cd edtech-research
-   ```
-2. **Navigate to the Target Paper Package:**
-   ```bash
-   cd papers/paper1-executable-curricula-as-code
-   ```
-3. **Execute Numerical Models & Reproduce Plots:**
-   Inspect the paper-specific `README.md` for exact dependencies, then execute the replication scripts directly.
-
----
-
-## Citation
-
-```bibtex
-@misc{fadele2026_edtech_suite,
-  title={Executable Curricula & Computational Reproducibility Suite},
-  author={Fadele, Ige Amos},
-  year={2026},
-  howpublished={\url{https://github.com/igefadele/edtech-research}}
-}
-```
-
----
-*Maintained under Open Science principles for rigorous academic verification and algorithmic reproducibility.*
